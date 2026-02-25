@@ -1,0 +1,13 @@
+{
+  "buildCommand": "",
+  "rewrites": [
+    { "source": "/broadcast", "destination": "/api/run-agent" },
+    { "source": "/run-agent", "destination": "/api/run-agent" },
+    { "source": "/", "destination": "/api/index" }
+  ],
+  "functions": {
+    "api/**/*.ts": {
+      "maxDuration": 60
+    }
+  }
+}

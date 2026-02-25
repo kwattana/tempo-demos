@@ -1,0 +1,20 @@
+{
+  "name": "doordash-agent",
+  "version": "1.0.0",
+  "description": "Instant Driver Payout + Supply Agent Demo for DoorDash using Tempo blockchain",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx server.ts",
+    "demo": "tsx src/demo.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0",
+    "@vercel/analytics": "^1.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@vercel/node": "^3.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}

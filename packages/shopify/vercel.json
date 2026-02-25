@@ -1,0 +1,13 @@
+{
+  "buildCommand": "",
+  "rewrites": [
+    { "source": "/chat", "destination": "/api/chat" },
+    { "source": "/cart", "destination": "/api/cart" },
+    { "source": "/", "destination": "/api/index" }
+  ],
+  "functions": {
+    "api/**/*.ts": {
+      "maxDuration": 60
+    }
+  }
+}

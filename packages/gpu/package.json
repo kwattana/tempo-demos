@@ -1,0 +1,22 @@
+{
+  "name": "tempo-sponge-agent",
+  "version": "1.0.0",
+  "description": "Autonomous AI agent for service discovery, negotiation, and payment on Tempo blockchain",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "vercel build",
+    "server": "bun run src/server.ts",
+    "demo": "bun run src/demo.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@vercel/node": "^3.0.0",
+    "typescript": "^5.6.0"
+  }
+}

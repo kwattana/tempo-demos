@@ -1,0 +1,12 @@
+{
+  "buildCommand": "",
+  "rewrites": [
+    { "source": "/orchestrate", "destination": "/api/orchestrate" },
+    { "source": "/", "destination": "/api/index" }
+  ],
+  "functions": {
+    "api/**/*.ts": {
+      "maxDuration": 60
+    }
+  }
+}
